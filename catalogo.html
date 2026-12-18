@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo de ropa alternativa | CONTRA MODA</title>
+
+    <meta name="description" content="Explora el catálogo de CONTRA MODA y descubre prendas de moda alternativa, ropa urbana y estilos originales para expresar tu identidad.">
+
+    <meta name="author" content="CONTRA MODA">
+
+    <meta name="robots" content="index, follow">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="Inicio CONTRA MODA">
+        <img src="Imagenes /logo.jpg" alt="Logotipo CONTRA MODA" class="logo-img">
+      </a>
+
+      <!-- Botón Hamburguesa para Móvil (JS) -->
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú de navegación">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html" class="">INICIO</a></li>
+          <li><a href="catalogo.html" class="active">CATÁLOGO</a></li>
+          <li><a href="novedades.html" class="">NOVEDADES</a></li>
+          <li><a href="nosotros.html" class="">NOSOTROS</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" role="search" onsubmit="return false;">
+          <label for="search-inicio" class="sr-only">BUSCAR PRENDAS</label>
+         
+			<div class="search-container">
+    <input
+        type="search"
+        id="search-inicio"
+        placeholder="Buscar prendas..."
+        aria-label="Buscar prendas"
+    >
+</div>
+        </form>
+    <button type="button" id="abrir-carrito" class="cart-button">
+    Carrito (<span id="carrito-cantidad">0</span>)
+</button>   
+    
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="page-title-box border-pink">
+      <h1>CATÁLOGO DE ROPA ALTERNATIVA</h1>
+      <h2>Descubre nuestras prendas de moda alternativa y urbana.</h2>
+      <p>Piezas únicas con actitud. Selecciona tu próxima prenda.</p>
+    </section>
+
+    <section class="catalog-section" aria-label="Listado completo de productos">
+   <h2>Explora nuestra colección de ropa alternativa</h2>
+
+
+    <!-- FILTRO DE CATEGORÍAS -->
+    <div class="filter-container">
+        <label for="filtro">FILTRAR POR CATEGORÍA:</label>
+
+        <select id="filtro">
+            <option value="todos">Todas las prendas</option>
+            <option value="blusas">Blusas y tops</option>
+            <option value="pantalones">Pantalones</option>
+            <option value="chamarras">Chamarras</option>
+            <option value="faldas">Faldas</option>
+            <option value="vestidos">Vestidos</option>
+        </select>
+    </div>
+		
+		<section class="catalog-section">
+ 
+
+    <!-- CUADRÍCULA DE PRODUCTOS -->
+    <div class="product-grid">
+
+        <!-- Fila 1 -->
+        <article class="product-card card-accent-pink" data-categoria="blusas">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /IMG_8261.jpg" alt="Conjunto urbano alternativo">
+            </div>
+          <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Butterfly Top</span></h3>
+        <span aria-hidden="true">$4,900</span>
+    </a>
+    <label for="talla-butterfly" class="sr-only">Selecciona la talla de Butterfly Top</label>
+<select id="talla-butterfly" class="talla-producto" aria-label="Talla de Butterfly Top">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Butterfly Top" data-precio="4900">
+    Agregar al carrito
+</button>
+
+</div>
+        </article>
+
+        <article class="product-card card-accent-green" data-categoria="chamarras">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /screen175910.png" alt="Chaqueta oversize streetwear verde">
+            </div>
+
+            <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Chaqueta streetwear</span></h3>
+        <span aria-hidden="true">$8,000</span>
+    </a>
+    <label for="talla-chaqueta" class="sr-only">Selecciona la talla de Chaqueta streetwear</label>
+<select id="talla-chaqueta" class="talla-producto" aria-label="Talla de Chaqueta streetwear">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Chaqueta streetwear" data-precio="8000">
+    Agregar al carrito
+</button>
+</div>
+        </article>
+
+        <article class="product-card card-accent-cyan" data-categoria="pantalones">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /screen180117.jpg" alt="Conjunto de mezclilla gráfica estilo punk moderno">
+            </div>
+
+        <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Street Jeans</span></h3>
+        <span aria-hidden="true">$7,300</span>
+    </a>
+    <label for="talla-jeans" class="sr-only">Selecciona la talla de Street Jeans</label>
+<select id="talla-jeans" class="talla-producto" aria-label="Talla de Street Jeans">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Street Jeans" data-precio="7300">
+    Agregar al carrito
+</button>
+
+</div>
+        </article>
+
+        <article class="product-card card-accent-yellow" data-categoria="faldas">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /IMG_8258.png" alt="Conjunto girly">
+            </div>
+            <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Your Eyes Skirt</span></h3>
+        <span aria-hidden="true">$3,500</span>
+    </a>
+    <label for="talla-skirt" class="sr-only">Selecciona la talla de Your Eyes Skirt</label>
+<select id="talla-skirt" class="talla-producto" aria-label="Talla de Your Eyes Skirt">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Your Eyes Skirt" data-precio="3500">
+    Agregar al carrito
+</button>
+
+</div>
+        </article>
+
+        <!-- Fila 2 -->
+        <article class="product-card card-accent-purple" data-categoria="blusas">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /IMG_8259.png" alt="Conjunto vinilo claro corte asimétrico">
+            </div>
+            <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Pink T-Shirt</span></h3>
+        <span aria-hidden="true">$5,000</span>
+    </a>
+    <label for="talla-pink" class="sr-only">Selecciona la talla de Pink T-Shirt</label>
+<select id="talla-pink" class="talla-producto" aria-label="Talla de Pink T-Shirt">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Pink T-Shirt" data-precio="5000">
+    Agregar al carrito
+</button>
+
+</div>
+        </article>
+
+        <article class="product-card card-accent-pink" data-categoria="vestidos">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /IMG_8262.png" alt="Vestido grunge estampado vibrante">
+            </div>
+            <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Grunge Dress</span></h3>
+        <span aria-hidden="true">$4,300</span>
+    </a>
+    <label for="talla-grunge" class="sr-only">Selecciona la talla de Grunge Dress</label>
+<select id="talla-grunge" class="talla-producto" aria-label="Talla de Grunge Dress">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Grunge Dress" data-precio="4300">
+    Agregar al carrito
+</button>
+</div>
+        </article>
+
+        <article class="product-card card-accent-green" data-categoria="blusas">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /screen180017.png" alt="Top corto">
+            </div>
+        <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Colorful Top</span></h3>
+        <span aria-hidden="true">$2,900</span>
+    </a>
+    <label for="talla-colorful" class="sr-only">Selecciona la talla de Colorful Top</label>
+<select id="talla-colorful" class="talla-producto" aria-label="Talla de Colorful Top">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Colorful Top" data-precio="2900">
+    Agregar al carrito
+</button>
+</div>
+        </article>
+
+        <article class="product-card card-accent-cyan" data-categoria="blusas">
+            <div class="product-img-wrapper">
+                <img src="Imagenes /shoptery.jpg" alt="Conjunto peludo">
+            </div>
+
+            <div class="product-info">
+    <a href="#" class="btn-product">
+        <h3><span>Faux Fur Off-Shoulder</span></h3>
+        <span aria-hidden="true">$3,800</span>
+    </a>
+    <label for="talla-faux" class="sr-only">Selecciona la talla de Faux Fur Off-Shoulder</label>
+<select id="talla-faux" class="talla-producto" aria-label="Talla de Faux Fur Off-Shoulder">
+    <option value="">Selecciona tu talla</option>
+    <option value="CH (S)">CH (S)</option>
+    <option value="M">M</option>
+    <option value="G (L)">G (L)</option>
+    <option value="XG (XL)">XG (XL)</option>
+</select>
+<button type="button" class="agregar-carrito" data-nombre="Faux Fur Off-Shoulder" data-precio="3800">
+    Agregar al carrito
+</button>
+
+</div>
+        </article>
+
+    </div>
+</section>
+    <!-- Aquí termina el catálogo -->
+
+    
+        
+<!-- GUÍA DE TALLAS -->
+<section class="size-guide" aria-labelledby="size-guide-title">
+
+    <div class="page-title-box border-pink">
+        <h2 id="size-guide-title">GUÍA DE TALLAS DE ROPA CONTRA MODA</h2>
+        <p>Encuentra la medida ideal para tus prendas CONTRA MODA.</p>
+    </div>
+
+    <div class="size-table-wrapper">
+
+        <table class="size-table">
+
+            <caption>
+                Medidas aproximadas de blusas y pantalones en centímetros
+            </caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Tipo de prenda</th>
+                    <th scope="col">Medida</th>
+                    <th scope="col">CH (S)</th>
+                    <th scope="col">M</th>
+                    <th scope="col">G (L)</th>
+                    <th scope="col">XG (XL)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <!-- BLUSAS -->
+                <tr>
+                    <th scope="rowgroup" rowspan="3">Blusas</th>
+                    <th scope="row">Busto</th>
+                    <td>84–88</td>
+                    <td>89–94</td>
+                    <td>95–100</td>
+                    <td>101–108</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Cintura</th>
+                    <td>64–68</td>
+                    <td>69–74</td>
+                    <td>75–80</td>
+                    <td>81–88</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Largo</th>
+                    <td>52–56</td>
+                    <td>54–58</td>
+                    <td>56–60</td>
+                    <td>58–62</td>
+                </tr>
+
+                <!-- PANTALONES -->
+                <tr>
+                    <th scope="rowgroup" rowspan="3">Pantalones</th>
+                    <th scope="row">Cintura</th>
+                    <td>64–68</td>
+                    <td>69–74</td>
+                    <td>75–80</td>
+                    <td>81–88</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Cadera</th>
+                    <td>90–94</td>
+                    <td>95–100</td>
+                    <td>101–106</td>
+                    <td>107–114</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Largo</th>
+                    <td>98–102</td>
+                    <td>100–104</td>
+                    <td>102–106</td>
+                    <td>104–108</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p class="size-note">
+        <strong>Nota:</strong> Las medidas están expresadas en centímetros
+        y son aproximadas. Pueden variar según el diseño, el corte y la tela
+        de cada prenda. Compara tus medidas con esta guía antes de elegir tu talla.
+    </p>
+    </section>
+		</section>
+	  </section>
+
+    <!-- VENTANA DEL CARRITO -->
+<section id="carrito" class="cart-panel" aria-label="Carrito de compras">
+
+    <div class="cart-header">
+        <h2>Mi carrito 🛒</h2>
+
+        <button type="button" id="cerrar-carrito" aria-label="Cerrar carrito">
+            ✕
+        </button>
+    </div>
+
+    <div id="carrito-contenido">
+        <!-- Aquí aparecerán los productos seleccionados -->
+    </div>
+
+    <div class="cart-footer">
+        <p>
+           <strong>Total:</strong> 
+            <strong id="carrito-total">$0</strong>
+        </p>
+        <p class="cart-notice">
+            El total es un cálculo informativo. El pago se realizará
+            cuando se integre una plataforma de pago.
+        </p>
+    </div>
+
+</section>
+</main>
+
+
+  <!-- CINTA EDITORIAL ALTERNATIVA -->
+  <div class="ticker-tape" aria-hidden="true">
+    <span>CONTRA MODA ★ ROMPE EL ESTEREOTIPO ★ NO VENDEMOS ROPA, VENDEMOS IDENTIDAD ★ STREETWEAR ALTERNATIVO ★</span>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="Imagenes /logo.jpg" alt="CONTRA MODA" class="footer-logo">
+      <p>&copy; 2026 CONTRA MODA. El lado incomprendido de la moda.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

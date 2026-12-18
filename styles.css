@@ -1,0 +1,907 @@
+
+/* =========================================
+   2. RESET Y BASE
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #FBFAF2;
+  /* Textura sutil de cuadrícula alternativa */
+  background-image: radial-gradient(rgba(18, 18, 18, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: #121212;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* Estados Focus-Visible obligatorios para navegación por teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #ff2daa;
+  outline-offset: 3px;
+}
+
+/* Clases utilitarias de color */
+.bg-pink { background-color: #ff2daa; }
+.bg-green { background-color: #35D417; }
+.bg-cyan { background-color: #5CE1E6; }
+.bg-yellow { background-color: #FDF104; }
+.bg-purple { background-color: #AF2CFC; }
+.text-white { color: #ffffff; }
+
+/* =========================================
+   3. HEADER Y NAVEGACIÓN (ESTILO BERSHKA + PUNK)
+   ========================================= */
+.site-header {
+  background-color: #FBFAF2;
+  border-bottom: 3px solid #121212;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0.75rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: transform 0.25s ease;
+}
+
+
+.logo-img {
+  height: 169px;
+  width: auto;
+  object-fit: contain;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.75rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #121212;
+  font-weight: 900;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  padding: 4px 8px;
+  border: 2px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.main-nav a:hover {
+  background-color:#FDF104;
+  border-color:#121212;
+}
+
+.main-nav a.active {
+  background-color: #ff2daa;
+  color: #FBFAF2;
+  border-color: #121212;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.search-form input {
+  background: #FBFAF2;
+  border: 2px solid #121212;
+  padding: 5px 10px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #121212;
+  width: 145px;
+  transition: border-color 0.25s ease, width 0.25s ease, box-shadow 0.25s ease;
+}
+
+.search-form input:focus {
+  border-color:#ff2daa;
+  box-shadow: 3px 3px 0px #ff2daa;
+  width: 175px;
+}
+
+.cart-link {
+  text-decoration: none;
+  color: #121212;
+  font-weight: 900;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 2px solid #121212;
+  background-color: #FBFAF2;
+  transition: all 0.25s ease;
+}
+
+.cart-link:hover {
+  background-color: #35D417;
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0px #121212;
+}
+
+.cart-badge {
+  background-color: #ff2daa;
+  color: #FBFAF2;
+  font-size: 0.75rem;
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.menu-toggle {
+  display: none;
+  background:#121212;
+  color: #FBFAF2;
+  border: 2px solid #121212;
+  font-size: 1.3rem;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+}
+
+/* =========================================
+   4. CONTENIDO PRINCIPAL Y PORTADA (WIREFRAME PÁG 1-2)
+   ========================================= */
+.main-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1.25fr 0.9fr;
+  gap: 2.5rem;
+  align-items: center;
+  background-color: #FBFAF2;
+  border: 3px solid #121212;
+  box-shadow: 8px 8px 0px #ff2daa;
+  padding: 2.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.hero-main-logo {
+  max-width: 420px;
+  width: 100%;
+  margin: 1rem 0 1.25rem;
+}
+
+.sticker-tag {
+  display: inline-block;
+  font-weight: 900;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  padding: 4px 12px;
+  border: 2px solid #121212;
+  transform: rotate(-1.5deg);
+}
+
+.sticker-green { background-color: #35D417; color: #121212; }
+.sticker-cyan {
+  background-color: #5CE1E6;
+  color: #121212;
+  position: absolute;
+  top: -14px;
+  right: 16px;
+  z-index: 2;
+  transform: rotate(2deg);
+}
+
+.hero-tagline {
+  font-size: 1.65rem;
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.hero-desc {
+  font-size: 1.05rem;
+  margin-bottom: 1.75rem;
+  max-width: 560px;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn-brutal {
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  padding: 0.9rem 1.4rem;
+  border: 2.5px solid #121212;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-brutal:hover {
+  transform: translate(-2px, -2px);
+}
+
+.btn-pink { background-color: #ff2daa; color: #FBFAF2; }
+.btn-yellow { background-color: #FDF104; color: #121212; }
+
+.hero-editorial-img {
+  position: relative;
+  border: 3px solid #121212;
+  background-color: #F2F2F2;
+}
+
+.hero-editorial-img img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+/* =========================================
+   5. GRID DE PRODUCTOS BERSHKA + ALTERNATIVO
+   ========================================= */
+.home-section {
+  margin-bottom: 3.5rem;
+}
+
+.section-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #121212;
+  padding-bottom: 0.6rem;
+}
+
+.section-heading {
+  font-size: 1.2rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.section-heading-lg {
+  font-size: 1.8rem;
+  font-weight: 900;
+}
+
+.link-arrow {
+  text-decoration: none;
+  font-weight: 900;
+  color: #121212;
+  background-color: #5CE1E6;
+  padding: 4px 12px;
+  border: 2px solid #121212;
+  transition: background-color 0.25s ease;
+}
+
+.link-arrow:hover {
+  background-color: #ff2daa;
+  color: #FBFAF2;
+}
+
+.page-title-box {
+  background-color: #FBFAF2;
+  border: 3px solid #121212;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.page-title-box h1 {
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+/* Grid de 4 columnas en escritorio (1280px+) */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.product-card {
+  background-color: #FBFAF2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.9rem;
+  border: 2.5px solid #121212;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translate(-4px, -4px);
+}
+
+
+.product-img-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: #F2F2F2;
+  border: 2px solid #121212;
+  margin-bottom: 0.9rem;
+}
+
+.product-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-img-wrapper img {
+  transform: scale(1.06);
+}
+
+.badge-accent {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 9px;
+  font-size: 0.75rem;
+  font-weight: 900;
+  color:#121212;
+  border: 2px solid #121212;
+  z-index: 2;
+}
+
+/* Botón negro rectangular con flecha del wireframe */
+.btn-product {
+  background-color: #121212;
+  color: #FBFAF2;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.9rem;
+  padding: 0.85rem 1.1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-product:hover {
+  background-color: #ff2daa;
+  color: #FBFAF2;
+}
+
+/* =========================================
+   6. NOVEDADES Y NOSOTROS
+   ========================================= */
+.novedades-showcase {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.promo-banner-card {
+  border: 3px solid #121212;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.promo-banner-card h3 {
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.bg-purple h3, .bg-purple p {
+  color: #FBFAF2;
+}
+
+.sticker-mini {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 900;
+  padding: 3px 10px;
+  border: 2px solid #121212;
+}
+
+.badge-pill {
+  font-weight: 900;
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border: 2px solid #121212;
+}
+
+.novedades-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.title-with-arrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.back-arrow {
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #121212;
+  background-color: #FBFAF2;
+  padding: 0.25rem 0.7rem;
+  border: 2.5px solid #121212;
+  transition: all ;
+}
+
+.back-arrow:hover {
+  background-color: #ff2daa ;
+  color: #FBFAF2;
+}
+
+.tag-new {
+  background-color: #FDF104;
+  color: #121212;
+  font-weight: 900;
+  font-size: 0.85rem;
+  padding: 0.45rem 0.9rem;
+  border: 2.5px solid #121212;
+  box-shadow: 4px 4px 0px #121212;
+}
+
+.about-section {
+  max-width: 1020px;
+  margin: 0.5rem auto 3rem;
+}
+
+.about-header-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FBFAF2;
+  border: 3px solid #121212;
+  box-shadow: 6px 6px 0px #5CE1E6;
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.about-title {
+  font-size: 2.4rem;
+  font-weight: 900;
+}
+
+.about-brand {
+  font-size: 1.4rem;
+  color: #ff2daa;
+  font-weight: 900;
+}
+
+.about-logo-badge {
+  height: 75px;
+  width: auto;
+}
+
+.about-subtitle {
+  font-size: 1.3rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  background-color:#FDF104;
+  padding: 2px 10px;
+  border: 2px solid #121212;
+  display: inline-block;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 2.5rem;
+}
+
+.about-text {
+  background-color:#FBFAF2;
+  border: 2.5px solid #121212;
+  padding: 1.75rem;
+}
+
+.about-text p {
+  margin-bottom: 1.2rem;
+  font-size: 1.05rem;
+}
+
+.palette-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.swatch {
+  font-size: 0.75rem;
+  font-weight: 900;
+  padding: 6px 10px;
+  border: 2px solid #121212;
+}
+
+.team-box {
+  background-color: #121212;
+  color:#FBFAF2;
+  padding: 1.75rem;
+  border: 3px solid #121212;
+  box-shadow: 6px 6px 0px #AF2CFC;
+}
+
+.team-box h4 {
+  color: #FDF104;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 2px solid#ff2daa;
+  padding-bottom: 0.4rem;
+}
+
+.team-box ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* =========================================
+   7. CINTA EDITORIAL Y FOOTER
+   ========================================= */
+.ticker-tape {
+  background-color: #FDF104;
+  border-top: 3px solid #121212;
+  border-bottom: 3px solid #121212;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  font-weight: 900;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  margin-top: 3rem;
+}
+
+.site-footer {
+  background-color: #121212;
+  color: #FBFAF2;
+  padding: 2rem;
+}
+
+.footer-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-logo {
+  height: 95px;
+  background-color: #FBFAF2;
+  padding: 4px 8px;
+}
+
+/* =========================================
+   8. DISEÑO RESPONSIVO (768px y 360px)
+   ========================================= */
+@media (max-width: 960px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    padding: 1.75rem;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .novedades-showcase,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .header-container {
+    padding: 0.75rem 1rem;
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 2;
+  }
+
+  .header-actions {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 0.5rem;
+    border-top: 2px solid #121212;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    order: 4;
+    padding-top: 0.75rem;
+  }
+
+  .main-nav.is-open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .main-content {
+    padding: 1.25rem 1rem;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-header-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+/* Menú hamburguesa */
+@media (max-width: 768px) {
+
+    .main-nav {
+        display: none;
+    }
+
+    .main-nav.active {
+        display: flex;
+    }
+
+}
+
+/* GUÍA DE TALLAS CONTRA MODA */
+
+.size-guide {
+    margin: 48px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.size-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.size-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: center;
+    background: #fff;
+}
+
+.size-table caption {
+    padding: 12px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.size-table th,
+.size-table td {
+    border: 2px solid #222;
+    padding: 12px 10px;
+}
+
+.size-table thead th {
+    background-color: #f4b6d2;
+    color: #171717;
+}
+
+.size-table tbody th[scope="rowgroup"] {
+    background-color: #d8f29b;
+    vertical-align: middle;
+}
+
+.size-table tbody th[scope="row"] {
+    text-align: left;
+    background-color: #f5f5f5;
+}
+
+.size-note {
+    margin-top: 14px;
+    line-height: 1.6;
+}
+/* FILTRO DE CATEGORÍAS */
+
+.filter-container {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.filter-container select {
+    padding: 10px;
+    border: 2px solid #222;
+    cursor: pointer;
+}
+
+/* MENU HAMBURGUESA EN CELULARES */
+
+@media (max-width: 768px) {
+
+    .main-nav {
+        display: none;
+    }
+
+    .main-nav.active {
+        display: block;
+    }
+
+}
+
+/* BOTÓN DEL CARRITO */
+.cart-button {
+    background: #ff2daa;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.cart-button:hover {
+    background: #121212;
+}
+
+/* VENTANA DEL CARRITO */
+.cart-panel {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 360px;
+    max-width: 100%;
+    height: 100vh;
+    overflow-y: auto;
+    background: #FBFAF2;
+    color: #121212;
+    z-index: 9999;
+    padding: 24px;
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.cart-panel.activo {
+    display: block;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 2px solid #ff2daa;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.cart-header button {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.producto-carrito {
+    border-bottom: 1px solid #ccc;
+    padding: 14px 0;
+}
+
+.producto-carrito button {
+    padding: 6px 10px;
+    margin: 4px;
+    cursor: pointer;
+}
+
+.cart-footer {
+    margin-top: 24px;
+    border-top: 2px solid #121212;
+    padding-top: 16px;
+}
+
+.cart-notice {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.agregar-carrito {
+    background: #121212;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.agregar-carrito:hover {
+    background: #ff2daa;
+}
+/* SELECTOR DE TALLAS Y BOTÓN DEL CARRITO */
+
+.talla-producto {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #121212;
+    border-radius: 6px;
+    background: #FBFAF2;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.agregar-carrito {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #121212;
+    border-radius: 6px;
+    background: #ff2daa;
+    color: #121212;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.agregar-carrito:hover {
+    background: #121212;
+    color: white;
+}
+
+.agregar-carrito:focus-visible,
+.talla-producto:focus-visible {
+    outline: 3px solid #ff2daa;
+    outline-offset: 3px;
+}
